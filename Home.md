@@ -1,4 +1,5 @@
 Table of Contents
+- [Inpainting models](https://github.com/v8hid/infinite-zoom-automatic1111-webui/wiki/Inpainting-models)
 - [parameters](https://github.com/v8hid/infinite-zoom-automatic1111-webui/wiki/Parameters)
   - [Main](https://github.com/v8hid/infinite-zoom-automatic1111-webui/wiki/Parameters#main)
     - [Prompts table](https://github.com/v8hid/infinite-zoom-automatic1111-webui/wiki/Parameters#prompt-table)
