@@ -8,3 +8,4 @@ Table of Contents
     - [custom initial image](https://github.com/v8hid/infinite-zoom-automatic1111-webui/wiki/Parameters#custom-initial-image)
   - [Video](https://github.com/v8hid/infinite-zoom-automatic1111-webui/wiki/Parameters#video)
   - [Outpaint](https://github.com/v8hid/infinite-zoom-automatic1111-webui/wiki/Parameters#outpaint)
+  - [Recommended settings](https://github.com/v8hid/infinite-zoom-automatic1111-webui/wiki/Recommended-settings)
